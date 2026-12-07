@@ -5,7 +5,8 @@ Changelog
 1.2 (unreleased)
 ----------------
 
-- Nothing changed yet.
+- Load the ``meta.zcml`` of ``plone.rest`` before using the ``plone:service`` directive.
+  [mliebischer]
 
 
 1.1 (2023-03-06)

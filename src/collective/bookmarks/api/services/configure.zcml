@@ -4,6 +4,9 @@
     xmlns:plone="http://namespaces.plone.org/plone"
     i18n_domain="collective.bookmarks">
 
+  <!-- Provides the plone:service directive -->
+  <include package="plone.rest" file="meta.zcml" />
+
   -*- extra stuff goes here -*-
 <include package=".bookmarks" />
 <include package=".bookmark" />
